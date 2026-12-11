@@ -1,0 +1,13 @@
+{
+  "total_messages": 5572,
+  "ham": 4825,
+  "spam": 747,
+  "missing_values": 0,
+  "duplicate_rows": 403,
+  "after_cleaning": 5166,
+  "train_size": 4132,
+  "test_size": 1034,
+  "tfidf_features": 5227,
+  "test_size_fraction": 0.2,
+  "random_state": 42
+}
